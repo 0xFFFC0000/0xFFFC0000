@@ -1,4 +1,4 @@
-- Hi, I’m `0xFFFC0000`
+- Hi, I’m `0xFFFC0000` aka real identity Navid Rahimi
 - My background was in compilers; now I’m working on Monero.
 - Reach me: `0xFFFC0000@proton.me`
 - XMR Address: `8A6W6CvoM8i3Wr5GosNS4KTGbe3mFZSmJPCn6moju7E8NEhiL4WiP5QJTDd1eLGSbcCxzLs3PU2PL9H6XcGdBCQLDGdFe7W`
